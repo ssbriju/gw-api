@@ -4,6 +4,8 @@ metadata:
   name: ceph-s3route
   namespace: rook-ceph
 spec:
+  hostnames:
+  - "s3.ssbn.se"
   parentRefs:
   - name: nginx-gw
     namespace: default

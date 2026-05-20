@@ -4,6 +4,8 @@ metadata:
   name: ceph-route
   namespace: rook-ceph
 spec:
+  hostnames: 
+  - "ceph.ssbn.se"
   parentRefs:
   - name: nginx-gw
     namespace: default
