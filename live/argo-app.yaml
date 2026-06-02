@@ -8,6 +8,7 @@ spec:
   source: 
     repoURL: https://github.com/ssbriju/gw-api.git
     targetRevision: HEAD
+    path: live
   destination:
     server: https://kubernetes.default.svc
   syncPolicy:
