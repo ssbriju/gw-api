@@ -18,3 +18,13 @@ spec:
       namespaces:
         from: All
 
+  - name: https
+    protocol: TLS
+    port: 443
+    allowedRoutes:
+      namespaces:
+        from: All
+      kinds:
+        - kind: TLSRoute
+    tls:
+      mode: Passthrough     

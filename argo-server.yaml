@@ -1,0 +1,16 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: TLSRoute
+metadata:
+  name: argosrv-route
+  namespace: argocd
+spec:
+  hostnames: 
+  - "argosrv.ssbn.se"
+  parentRefs:
+  - name: nginx-gw
+    namespace: default
+    sectionName: https 
+  rules:
+  - backendRefs:
+    - name: argocd-server
+      port: 443
