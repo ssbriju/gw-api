@@ -1,0 +1,20 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: ss-argo-application
+  namespace: argocd
+  labels:
+    config: argoconfig
+spec:
+  project: default
+
+  source: 
+    repoUrl: https://github.com/ssbriju/gw-api.git
+    targetRevison: HEAD
+  destination:
+    server: https://kubernetes.default.svc
+
+  syncPolicy:
+    automated:
+      enabled: false
+
